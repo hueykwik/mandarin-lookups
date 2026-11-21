@@ -1,5 +1,5 @@
 <!--
-LAST-UPDATED: 2026-11-20
+LAST-UPDATED: 2026-11-21
 This file is the single source of truth for the daily Mandarin reading-brief
 cloud routine. The Claude Code routine config is just a bootstrap that clones
 this repo and follows this file — so edit HERE, commit, and the next run picks
@@ -403,18 +403,15 @@ Send the brief via the Gmail MCP connector to **huey.kwik@gmail.com**.
 
 ## Step 6.5 — Archive the brief for the local reading page (after sending)
 
-Huey's Mac builds a reading page (article beside guide) from a private archive
-repo, which is cloned into your sandbox with push access:
+Huey's Mac builds a reading page (article beside guide, with photos) from a private
+archive repo cloned into your sandbox. Run this ONE command, exactly, and don't improvise
+your own git steps (it copies /tmp/brief_final.md, /tmp/article.txt and /tmp/img/* into
+briefs/<date>/ and pushes to whatever branch the sandbox gave you):
 
-    ARCHIVE_DIR=$(find / -type d -name mandarin-reading-archive -not -path '*/node_modules/*' 2>/dev/null | head -1)
-    D=$(TZ=Pacific/Honolulu date +%F)
-    cd "$ARCHIVE_DIR" && git checkout -B claude/briefs origin/claude/briefs 2>/dev/null || git checkout -B claude/briefs
-    mkdir -p "briefs/$D"
-    cp /tmp/brief_final.md "briefs/$D/brief.md"   # or brief_annotated.md if that is what you emailed
-    [ -s /tmp/article.txt ] && cp /tmp/article.txt "briefs/$D/article.txt"
-    cp /tmp/img/* "briefs/$D/" 2>/dev/null || true
-    git add briefs && git -c user.name="reading-brief" -c user.email="noreply@anthropic.com" \
-      commit -qm "Brief $D" && git pull -q --rebase origin claude/briefs; git push origin claude/briefs
+    bash "$(find / -path '*/mandarin-lookups/routines/archive_brief.sh' 2>/dev/null | head -1)"
+
+Put its last output line (ARCHIVED … / ARCHIVE …) in your end-of-run summary.
+If your context was compacted, re-read this step before archiving.
 
 Do this only for news briefs (not song days), and only AFTER the email is sent.
 If anything here fails, mention it in your end-of-run summary and stop; never
