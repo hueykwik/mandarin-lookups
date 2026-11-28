@@ -1,5 +1,12 @@
 {
   "_comment": "Pool for the weekly song-day guide (routines/song_guide.md). Goal: songs Huey will actually hear (streaming charts, KTV, Taiwan/Singapore daily life), not literary deep cuts. tier='current' = charting 2019+ (sourced from KKBOX 2025 year-end, Holiday KTV Mandarin request chart, KKBOX 2024, Nov 2026); tier='ktv' = evergreen KTV staples. region is TW/CN/HK/MY/SG. Refresh the current tier yearly from KKBOX 華語年度 + KTV request charts.",
+  "pinned": {
+    "2026-11-29": {
+      "title": "東方之珠",
+      "artist": "羅大佑",
+      "why": "Requested: a song about Hong Kong"
+    }
+  },
   "songs": [
     {
       "title": "跳樓機",
@@ -391,6 +398,13 @@
       "artist": "趙雷",
       "year": 2016,
       "region": "CN",
+      "tier": "ktv"
+    },
+    {
+      "title": "東方之珠",
+      "artist": "羅大佑",
+      "year": 1991,
+      "region": "TW",
       "tier": "ktv"
     }
   ]

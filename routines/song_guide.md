@@ -1,5 +1,5 @@
 <!--
-LAST-UPDATED: 2026-11-11
+LAST-UPDATED: 2026-11-28
 Song-day variant of the daily reading brief. reading_brief.md Step 0 hands off
 here on song days; everything not spelled out below (lookup table, synonym
 annotation, image-marker strip, email) reuses the matching step in
@@ -22,6 +22,10 @@ search fails, proceed with empty memory and add the footer note
 
 Load the pool from `$REPO_DIR/data/songs.json`. Pick only from this pool — do
 not invent songs or pull titles from memory.
+
+**Pinned picks come first.** If `pinned` in songs.json has an entry for today's
+HST date, use that song and skip the rules below, even if it was sent before.
+Fall back to the rules below only if its lyrics can't be fetched (Step S3).
 
 The point is songs the reader will actually **hear**: on streaming charts, at
 KTV, in shops and cafés in Taiwan and Singapore. Popularity beats lyrical depth.
