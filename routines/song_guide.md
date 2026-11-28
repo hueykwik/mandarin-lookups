@@ -25,6 +25,8 @@ not invent songs or pull titles from memory.
 
 **Pinned picks come first.** If `pinned` in songs.json has an entry for today's
 HST date, use that song and skip the rules below, even if it was sent before.
+If the pin has a `note`, follow it when writing the guide; it overrides the
+song-specific guidance in Step S5 where they conflict.
 Fall back to the rules below only if its lyrics can't be fetched (Step S3).
 
 The point is songs the reader will actually **hear**: on streaming charts, at
