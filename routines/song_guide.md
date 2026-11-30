@@ -29,6 +29,12 @@ If the pin has a `note`, follow it when writing the guide; it overrides the
 song-specific guidance in Step S5 where they conflict.
 Fall back to the rules below only if its lyrics can't be fetched (Step S3).
 
+**Mandarin only.** Every unpinned pick must be sung in Mandarin, not Cantonese,
+Hokkien/Taiwanese or another language. When a song exists in two versions
+(e.g. a Cantonese original and a Mandarin cover), use the Mandarin one and fetch
+its lyrics. A pinned song is used whatever its language; say which language it
+is in the Level section.
+
 The point is songs the reader will actually **hear**: on streaming charts, at
 KTV, in shops and cafés in Taiwan and Singapore. Popularity beats lyrical depth.
 
