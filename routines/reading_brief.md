@@ -252,7 +252,9 @@ For the picked article, fetch the full article body (not just the RSS summary) u
 Once the article passes the paywall gate below, write its cleaned body text to
 `/tmp/article.txt`: the article's own paragraphs only, in order, exactly as
 published (same character set, no translation, no edits), one blank line between
-paragraphs. Drop navigation, captions, "related articles", ads, author bios and
+paragraphs. Put each in-article section subheading (the page's h2/h3, often
+bold or coloured) on its own line prefixed with `### `, e.g. `### 洋流沒有改變選舉行為`.
+Drop navigation, captions, "related articles", ads, author bios and
 share prompts. If you could only get the RSS summary, write nothing to that file.
 Steps 5 and 6.5 use it.
 
