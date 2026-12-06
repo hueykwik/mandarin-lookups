@@ -85,9 +85,21 @@ before __SOURCE_VERB__, and nothing more. Write in English. Hard limits:
   no restating what the __SOURCE__ itself will say.
 - **If the __SOURCE__ explains it, skip it.** Only supply context the __SOURCE__
   assumes the audience already has.
-- Name the speakers/participants and the topic in one clause; do not profile them.
+- Name the speakers/participants and the topic in one clause here; who they are
+  goes in Who's Who below.
 - If the __SOURCE__ is from a Mainland source and the reader is Taiwan-oriented
   (or vice versa), add one short register note here.
+
+### Who's Who
+- **{name in characters}** ({pinyin}; English name if commonly used): one sentence —
+  who they are (role, organisation, why they matter here) and where they stand in
+  this __SOURCE__ (e.g. critic vs. defender, host vs. guest).
+- … one bullet per person or organisation the __SOURCE__ names and leans on
+  (usually 1–6). Include people the __SOURCE__ only mentions in passing as if the
+  reader knows them (a politician, CEO, celebrity, the hosts' recurring friends).
+  Unlike the gist above, this may supply background the __SOURCE__ gives too, since
+  the reader needs to keep names straight while __SOURCE_VERB__. Skip the section
+  only if no named person matters.
 
 ### Terms Assumed, Not Explained
 - **{term in characters}** ({pinyin}): one sentence, English.
