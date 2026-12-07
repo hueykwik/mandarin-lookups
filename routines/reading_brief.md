@@ -1,5 +1,5 @@
 <!--
-LAST-UPDATED: 2026-11-21
+LAST-UPDATED: 2026-12-07
 This file is the single source of truth for the daily Mandarin reading-brief
 cloud routine. The Claude Code routine config is just a bootstrap that clones
 this repo and follows this file — so edit HERE, commit, and the next run picks
@@ -35,7 +35,30 @@ run log. If it prints `Sunday` you MUST take the song path even if the fired-at
 reminder or your own sense of the date suggests otherwise.
 
 On a song day, read `routines/song_guide.md` in this repo and follow it instead of
-the steps below (it reuses several of them). Otherwise continue with Step 1.
+the steps below (it reuses several of them). Otherwise continue with Step 0.5.
+
+## Step 0.5 — Requested topic?
+
+Huey can ask for a specific topic on a given day. Check for a request file:
+
+    REPO_DIR=$(find / -type d -name mandarin-lookups 2>/dev/null | head -1)
+    D=$(TZ=Pacific/Honolulu date +%F)
+    cat "$REPO_DIR/routines/requests/$D.md" 2>/dev/null || echo "NO REQUEST for $D"
+
+Print the output. If there is NO request, continue with Step 1 as usual.
+
+If a request exists, it replaces Steps 1–4 for today:
+- Build candidates with the Google News RSS search URLs from Step 1, using the
+  queries in the request file (Traditional and Simplified variants as given).
+- Ignore the 24-hour window, the recency memory (Step 2.5), the cooldowns and
+  the genre-balance rule. The request is the topic; only quality matters.
+- Prefer the variant and genre the request asks for; otherwise prefer a
+  Traditional-character, substantive piece (review, analysis, feature) over a
+  short news item or a listicle.
+- Then continue at Step 4.25. The paywall gate and the full-text requirement
+  still apply: if the pick fails them, take the next-best candidate on the
+  same topic. Only if no candidate on the topic survives, say so in a single
+  line at the top of the email and fall back to Step 1.
 
 ## Step 1 — Fetch sources (last 24h only)
 
